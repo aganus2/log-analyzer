@@ -1,4 +1,4 @@
-# mylogtool
+# Log Analyzer
 
 **Find concerning or important messages in the logs**
 
